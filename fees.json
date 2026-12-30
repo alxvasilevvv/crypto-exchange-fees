@@ -1,0 +1,392 @@
+{
+  "name": "Crypto exchange base trading fees: BingX, MEXC, OKX, KuCoin, Bybit, Bitget, Kraken Pro",
+  "description": "Published spot and perpetual futures fees for a regular user without a VIP level, read from each exchange’s own page, with the source link and the date it was checked.",
+  "version": "2026-12-25",
+  "updated": "2026-12-25",
+  "unit": "percent of trade value; maker and taker, one side of a trade",
+  "scope": "Regular user, no VIP level, no platform-token discount, no referral discount, no temporary promotion. Funding, spread and withdrawal fees are not included.",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "BingXApp (bingxapp.net), \"Crypto exchange base trading fees: BingX, MEXC, OKX, KuCoin, Bybit, Bitget, Kraken Pro\", version 2026-12-25, https://bingxapp.net/data/crypto-exchange-fees, licensed under CC BY 4.0.",
+  "publisher": {
+    "name": "BingXApp",
+    "url": "https://bingxapp.net/",
+    "disclosure": "Independent site that earns a commission from BingX referrals. It is not BingX and none of the exchanges listed reviewed this data."
+  },
+  "documentation": "https://bingxapp.net/data/crypto-exchange-fees",
+  "corrections": "contact@bingxapp.net",
+  "exchanges": [
+    {
+      "id": "bingx",
+      "exchange": "BingX",
+      "spot_maker_percent": 0.1,
+      "spot_taker_percent": 0.1,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.05,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 10,
+      "spot_taker_round_trip_usdt_per_10000": 20,
+      "checked": "2026-12-21",
+      "source_spot": {
+        "title": "BingX Adds Spot Trading Volume in VIP Level Calculations and Adjusts Spot Trading Fee Discounts",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/25658744343705-bingxmenambahkanvolumetradingspotdalamperhitungantingkatvipdanmenyesuaikandiskonbiayaspottradinguntukpenggunavip"
+      },
+      "source_futures": {
+        "title": "BingX Adjusts Perpetual Futures Trading Fees for VIP Users & Introduces Supreme VIP Level",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/23996776295449-bingxadjustsperpetualfuturestradingfeesforvipusers&introducessupremeviplevel"
+      }
+    },
+    {
+      "id": "mexc",
+      "exchange": "MEXC",
+      "spot_maker_percent": 0,
+      "spot_taker_percent": 0.05,
+      "futures_maker_percent": 0,
+      "futures_taker_percent": 0.02,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "BTCUSDT contract; other contracts are priced differently, see the source",
+      "futures_taker_round_trip_usdt_per_10000": 4,
+      "spot_taker_round_trip_usdt_per_10000": 10,
+      "checked": "2026-12-21",
+      "source_spot": {
+        "title": "MEXC Fees Explained: Complete Trading, Futures & Withdrawal Fees Guide",
+        "publisher": "MEXC Learn",
+        "url": "https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1"
+      },
+      "source_futures": {
+        "title": "MEXC Fees Explained: Complete Trading, Futures & Withdrawal Fees Guide",
+        "publisher": "MEXC Learn",
+        "url": "https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1"
+      }
+    },
+    {
+      "id": "okx",
+      "exchange": "OKX",
+      "spot_maker_percent": 0.08,
+      "spot_taker_percent": 0.1,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.05,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 10,
+      "spot_taker_round_trip_usdt_per_10000": 20,
+      "checked": "2026-12-21",
+      "source_spot": {
+        "title": "Updates to Global Fee Framework",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/updates-to-global-fee-framework"
+      },
+      "source_futures": {
+        "title": "Updates to Global Fee Framework",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/updates-to-global-fee-framework"
+      }
+    },
+    {
+      "id": "kucoin",
+      "exchange": "KuCoin",
+      "spot_maker_percent": 0.1,
+      "spot_taker_percent": 0.1,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.06,
+      "spot_scope": "class A pairs; class B and class C pairs cost more, see the source",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 12,
+      "spot_taker_round_trip_usdt_per_10000": 20,
+      "checked": "2026-12-21",
+      "source_spot": {
+        "title": "VIP Program Update: Spot Trading Fees & Volume Requirements Will Be Updated",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-vip-program-update-spot-trading-fees-volume-requirements-will-be-updated"
+      },
+      "source_futures": {
+        "title": "VIP Program Update: Spot Trading Fees & Volume Requirements Will Be Updated",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-vip-program-update-spot-trading-fees-volume-requirements-will-be-updated"
+      }
+    },
+    {
+      "id": "bybit",
+      "exchange": "Bybit",
+      "spot_maker_percent": 0.1,
+      "spot_taker_percent": 0.1,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.055,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 11,
+      "spot_taker_round_trip_usdt_per_10000": 20,
+      "checked": "2026-12-25",
+      "source_spot": {
+        "title": "Bybit’s Fees That You Need to Know",
+        "publisher": "Bybit Help Center",
+        "url": "https://www.bybit.com/en/help-center/article/Bybit-Fees-You-Need-to-Know"
+      },
+      "source_futures": {
+        "title": "Bybit’s Fees That You Need to Know",
+        "publisher": "Bybit Help Center",
+        "url": "https://www.bybit.com/en/help-center/article/Bybit-Fees-You-Need-to-Know"
+      }
+    },
+    {
+      "id": "bitget",
+      "exchange": "Bitget",
+      "spot_maker_percent": 0.1,
+      "spot_taker_percent": 0.1,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.06,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 12,
+      "spot_taker_round_trip_usdt_per_10000": 20,
+      "checked": "2026-12-25",
+      "source_spot": {
+        "title": "Bitget Product Fees FAQ",
+        "publisher": "Bitget Support",
+        "url": "https://www.bitget.com/support/articles/12560603892733"
+      },
+      "source_futures": {
+        "title": "Bitget Product Fees FAQ",
+        "publisher": "Bitget Support",
+        "url": "https://www.bitget.com/support/articles/12560603892733"
+      }
+    },
+    {
+      "id": "kraken",
+      "exchange": "Kraken Pro",
+      "spot_maker_percent": 0.4,
+      "spot_taker_percent": 0.8,
+      "futures_maker_percent": 0.02,
+      "futures_taker_percent": 0.05,
+      "spot_scope": "all standard pairs",
+      "futures_scope": "perpetual futures, regular user",
+      "futures_taker_round_trip_usdt_per_10000": 10,
+      "spot_taker_round_trip_usdt_per_10000": 160,
+      "checked": "2026-12-25",
+      "source_spot": {
+        "title": "Kraken Pro fees",
+        "publisher": "Kraken",
+        "url": "https://www.kraken.com/pro/fees"
+      },
+      "source_futures": {
+        "title": "Kraken Pro fees",
+        "publisher": "Kraken",
+        "url": "https://www.kraken.com/pro/fees"
+      }
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-21",
+      "checked": "2026-12-21",
+      "subject": "BingX",
+      "what": "Monthly re-read of both fee announcements: spot for an ordinary user 0.1000% maker and 0.1000% taker, perpetual futures at VIP 0 0.0200% maker and 0.0500% taker. Unchanged since the November check.",
+      "source": {
+        "title": "BingX Adds Spot Trading Volume in VIP Level Calculations and Adjusts Spot Trading Fee Discounts",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/25658744343705-bingxmenambahkanvolumetradingspotdalamperhitungantingkatvipdanmenyesuaikandiskonbiayaspottradinguntukpenggunavip"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "checked": "2026-12-21",
+      "subject": "MEXC",
+      "what": "Monthly re-read of MEXC's fee guide (still stating it was verified on 8 October 2026): spot 0% maker and 0.05% taker; futures 0% maker and 0.020% taker on BTCUSDT (unchanged), ETHUSDT 0% and 0.010%, standard-tier contracts 0.010% maker and 0.040% taker. The guide adds that the full futures schedule runs up to 0.100% for some contracts.",
+      "source": {
+        "title": "MEXC Fees Explained: Complete Trading, Futures & Withdrawal Fees Guide",
+        "publisher": "MEXC Learn",
+        "url": "https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "checked": "2026-12-21",
+      "subject": "OKX",
+      "what": "Monthly re-read of the global fee framework: regular user spot 0.0800% maker and 0.1000% taker in all three spot groups, perpetual futures 0.0200% maker and 0.0500% taker in both groups. Unchanged.",
+      "source": {
+        "title": "Updates to Global Fee Framework",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/updates-to-global-fee-framework"
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "checked": "2026-12-21",
+      "subject": "KuCoin",
+      "what": "Monthly re-read of the VIP spot announcement and the futures fee structure: LV0 spot 0.100% / 0.100% in class A (0.200% in class B, 0.300% in class C), futures 0.020% maker and 0.060% taker. Unchanged.",
+      "source": {
+        "title": "VIP Program Update: Spot Trading Fees & Volume Requirements Will Be Updated",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-vip-program-update-spot-trading-fees-volume-requirements-will-be-updated"
+      }
+    },
+    {
+      "date": "2026-12-18",
+      "checked": "2026-12-25",
+      "subject": "KuCoin",
+      "what": "Not a fee change, but it decides whether the rate is of any use: the EU’s 22nd sanctions package bans transactions with KuCoin (Peken Global Limited) from this date, with a narrow wind-down window until 7 January 2027. Binance and Bybit stopped transfers to and from KuCoin. KuCoin rejects the allegations.",
+      "source": {
+        "title": "EU 22nd Russia sanctions package targets KuCoin",
+        "publisher": "Chainalysis",
+        "url": "https://www.chainalysis.com/blog/european-union-22nd-russia-sanctions-packages-crypto/"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "checked": "2026-11-24",
+      "subject": "BingX",
+      "what": "Monthly re-read of both fee announcements: spot for an ordinary user 0.1000% maker and 0.1000% taker, perpetual futures at VIP 0 0.0200% maker and 0.0500% taker. Unchanged since the September check.",
+      "source": {
+        "title": "BingX Adds Spot Trading Volume in VIP Level Calculations and Adjusts Spot Trading Fee Discounts",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/25658744343705-bingxmenambahkanvolumetradingspotdalamperhitungantingkatvipdanmenyesuaikandiskonbiayaspottradinguntukpenggunavip"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "checked": "2026-11-24",
+      "subject": "MEXC",
+      "what": "Monthly re-read of MEXC's fee guide (the page states it was verified on 8 October 2026): spot 0% maker and 0.05% taker; futures 0% maker and 0.02% taker on BTCUSDT, with other contracts listed at up to 0.010% maker and 0.040% taker. The BTCUSDT rate used in our tables is unchanged.",
+      "source": {
+        "title": "MEXC Fees Explained: Complete Trading, Futures & Withdrawal Fees Guide",
+        "publisher": "MEXC Learn",
+        "url": "https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "checked": "2026-11-24",
+      "subject": "OKX",
+      "what": "Monthly re-read of the global fee framework: regular user spot 0.0800% maker and 0.1000% taker, perpetual futures 0.0200% maker and 0.0500% taker. Unchanged.",
+      "source": {
+        "title": "Updates to Global Fee Framework",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/updates-to-global-fee-framework"
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "checked": "2026-11-24",
+      "subject": "KuCoin",
+      "what": "Monthly re-read: LV0 spot 0.100% / 0.100% in class A (0.200% in class B, 0.300% in class C), futures 0.020% maker and 0.060% taker. Unchanged.",
+      "source": {
+        "title": "VIP Program Update: Spot Trading Fees & Volume Requirements Will Be Updated",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-vip-program-update-spot-trading-fees-volume-requirements-will-be-updated"
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "checked": "2026-12-25",
+      "subject": "MEXC",
+      "what": "Not a fee change: FinCEN, part of the US Treasury, named MEXC Global a primary money laundering concern. US financial institutions may not transfer funds to or from it, crypto included, from 9 January 2027 (first set for 10 December 2026).",
+      "source": {
+        "title": "FinCEN FAQs: order on transmittals of funds involving MEXC Global",
+        "publisher": "FinCEN (US Treasury)",
+        "url": "https://www.fincen.gov/sites/default/files/100/FinCEN-MEXC-FAQs.pdf"
+      }
+    },
+    {
+      "date": "2026-09-15",
+      "checked": "2026-09-15",
+      "subject": "KuCoin",
+      "what": "Futures fee structure as published: 0.020% maker and 0.060% taker at the base rate.",
+      "source": {
+        "title": "KuCoin Futures Fee Structure",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-futures-fee"
+      }
+    },
+    {
+      "date": "2026-09-13",
+      "checked": "2026-09-13",
+      "subject": "MEXC",
+      "what": "Current published schedule for a standard user: spot 0% maker and 0.05% taker, futures 0% maker and 0.02% taker, with periodic zero-fee promotions on selected pairs and a further discount for MX holders. This supersedes the 2025 campaign wording about zero fees on all spot pairs, which is still quoted across the web.",
+      "source": {
+        "title": "MEXC Fees Explained: Complete Trading, Futures & Withdrawal Fees Guide",
+        "publisher": "MEXC Learn",
+        "url": "https://www.mexc.com/learn/article/mexc-fees-explained-complete-trading-futures-withdrawal-fees-guide/1"
+      }
+    },
+    {
+      "date": "2026-09-09",
+      "checked": "2026-09-15",
+      "subject": "OKX",
+      "what": "Advance notice of a spot and futures fee adjustment. The change applies to VIP 7 and VIP 8; the regular tier is left at 0.0800% maker and 0.1000% taker on spot, 0.0200% maker and 0.0500% taker on futures.",
+      "source": {
+        "title": "Advance Notice: Spot and Futures Trading Fee Adjustment",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/advance-notice-spot-and-futures-trading-fee-adjustment-090926"
+      }
+    },
+    {
+      "date": "2026-08-26",
+      "checked": "2026-09-28",
+      "subject": "BingX",
+      "what": "VIP0 rates confirmed from the exchange announcement: spot 0.1000% maker and 0.1000% taker; futures 0.02% maker and 0.05% taker.",
+      "source": {
+        "title": "BingX Adds Spot Trading Volume in VIP Level Calculations and Adjusts Spot Trading Fee Discounts",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/25658744343705-bingxmenambahkanvolumetradingspotdalamperhitungantingkatvipdanmenyesuaikandiskonbiayaspottradinguntukpenggunavip"
+      }
+    },
+    {
+      "date": "2026-07-01",
+      "checked": "2026-09-10",
+      "subject": "EU regulation",
+      "what": "The MiCA transitional period ends across the EU. After this date, serving EU clients without CASP authorisation breaches EU law. Whether any given exchange holds that authorisation has to be checked in the ESMA register, not taken from a marketing page.",
+      "source": {
+        "title": "Statement on the end of transitional periods under MiCA (ESMA75-113276571-1679)",
+        "publisher": "ESMA",
+        "url": "https://www.esma.europa.eu/sites/default/files/2026-04/ESMA75-113276571-1679_Statement_on_the_end_of_transitional_periods_under_MiCA.pdf"
+      }
+    },
+    {
+      "date": "2026-06-26",
+      "checked": "2026-12-25",
+      "subject": "BingX",
+      "what": "A new Elite level became permanent between VIP 0 and VIP 1: spot 0.05% maker and 0.08% taker from 500,000 USDT of 30-day spot volume, perpetual futures 0.018% maker and 0.045% taker from 5,000,000 USDT of 30-day futures volume. Supreme VIP futures taker went from 0.028% to 0.025%. The notice does not change the VIP 0 rates.",
+      "source": {
+        "title": "BingX VIP Fee Structure Upgrade and Official Launch of Elite Level",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/16455102764943"
+      }
+    },
+    {
+      "date": "2025-11-25",
+      "checked": "2026-09-15",
+      "subject": "OKX",
+      "what": "Global fee framework update takes effect, setting the regular-user rates that still stand: spot 0.0800% / 0.1000%, futures 0.0200% / 0.0500%.",
+      "source": {
+        "title": "Updates to Global Fee Framework",
+        "publisher": "OKX Help Centre",
+        "url": "https://www.okx.com/en-us/help/updates-to-global-fee-framework"
+      }
+    },
+    {
+      "date": "2024-11-06",
+      "checked": "2026-09-15",
+      "subject": "KuCoin",
+      "what": "VIP program update: the base LV0 spot rate is not one number but three, 0.100% for class A pairs, 0.200% for class B and 0.300% for class C, maker and taker alike.",
+      "source": {
+        "title": "VIP Program Update: Spot Trading Fees & Volume Requirements Will Be Updated",
+        "publisher": "KuCoin Announcements",
+        "url": "https://www.kucoin.com/announcement/en-vip-program-update-spot-trading-fees-volume-requirements-will-be-updated"
+      }
+    },
+    {
+      "date": "2023-10-25",
+      "checked": "2026-09-28",
+      "subject": "BingX",
+      "what": "Perpetual futures fee schedule that still stands for regular users: VIP0 at 0.0200% maker and 0.0500% taker, falling through VIP1–VIP5 to 0.0000% maker and 0.0280% taker at Supreme VIP. Re-read on the check date; the regular tier is unchanged.",
+      "source": {
+        "title": "BingX Adjusts Perpetual Futures Trading Fees for VIP Users & Introduces Supreme VIP Level",
+        "publisher": "BingX Announcements",
+        "url": "https://bingx.com/en/support/articles/23996776295449-bingxadjustsperpetualfuturestradingfeesforvipusers&introducessupremeviplevel"
+      }
+    }
+  ]
+}
